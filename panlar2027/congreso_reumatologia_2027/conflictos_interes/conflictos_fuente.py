@@ -1,4 +1,4 @@
-# Llena el formato original de conflictos de interés (sin modificarlo): solo escribe fecha, título, autores y el autor que firma.
+# Llena el formato original de conflictos de interés (sin modificarlo): solo escribe fecha, título y autores, en negro.
 # Genera un PDF por póster y uno combinado con los cinco.
 import sys, io
 from pypdf import PdfReader, PdfWriter
@@ -19,7 +19,7 @@ POSTERS = [
  ('Escleromalacia_perforante', 'Escleromalacia perforante grave sin enfermedad autoinmune sistémica identificable: un dilema terapéutico para el reumatólogo. Reporte de caso',
   ['Erlinda Esther Rivera Pertuz', 'Nestor Fabian Sanabria Duarte', 'José Ángel Salas Siado']),
 ]
-INK = (0.08, 0.2, 0.45)
+INK = (0, 0, 0)
 todos = PdfWriter()
 for slug, title, authors in POSTERS:
     p = PdfReader(ORIG).pages[0]; W, H = float(p.mediabox.width), float(p.mediabox.top)   # la página empieza en y=8,58
@@ -30,7 +30,6 @@ for slug, title, authors in POSTERS:
     while len(simpleSplit(title, 'Helvetica-Bold', size, 598 - 133)) > 2: size -= 0.2
     for i, l in enumerate(simpleSplit(title, 'Helvetica-Bold', size, 598 - 133)): put(133, 319.4 + i * (size + 1.4), l, 'Helvetica-Bold', size)
     for i, l in enumerate(simpleSplit(', '.join(authors), 'Helvetica', 10.5, 573)): put(25, 458 + i * 13.5, l)
-    put(25, 741, FIRMA, 'Helvetica-Bold', 10.5)
     c.save(); buf.seek(0); p.merge_page(PdfReader(buf).pages[0])
     w = PdfWriter(); w.add_page(p); w.write(f'{OUTDIR}/Conflictos_interes_{slug}.pdf')
     todos.add_page(p); print('ok', slug, round(size, 1))
