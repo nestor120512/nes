@@ -42,7 +42,7 @@ for (const a of d.annexes || []) {
     ch.push(P(a.caption, { size: 18, after: 120, align: AlignmentType.LEFT }));
   }
 }
-if (d.refs && d.refs.length) {
+if (d.refs && d.refs.length && !process.env.SIN_REFERENCIAS) {
   ch.push(P({ text: 'Referencias', bold: true }, { before: 240, after: 60, align: AlignmentType.LEFT, keepNext: true }));
   d.refs.forEach((r, i) => ch.push(P(`${i + 1}. ${r}`, { size: 18, after: 40, align: AlignmentType.LEFT })));
 }
