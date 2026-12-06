@@ -5,18 +5,18 @@ from pypdf import PdfReader, PdfWriter
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import simpleSplit
 ORIG, OUTDIR = sys.argv[1:3]
-FECHA = '4 de diciembre de 2026'
+FECHA = '6 de diciembre de 2026'
 FIRMA = 'Nestor Fabian Sanabria Duarte'
 POSTERS = [
- ('Dermatomiositis', 'Dermatomiositis juvenil anti-Mi-2 de curso policíclico con respuesta repetida a inmunoglobulina intravenosa: reporte de caso',
+ ('Dermatomiositis', 'Dermatomiositis Juvenil Anti-Mi-2 de Curso Policíclico con Respuesta Repetida a Inmunoglobulina Intravenosa',
   ['Nestor Fabian Sanabria Duarte', 'José Ángel Salas Siado', 'Sandra Sofía Sánchez Hernández', 'Juan Camilo Tafur Vidal']),
- ('Polineuropatia_LES_ANA_negativos', 'Polineuropatía sensitivo-motora axonal severa como manifestación incapacitante de lupus eritematoso sistémico con anticuerpos antinucleares negativos: reporte de caso',
+ ('Polineuropatia_LES_ANA_negativos', 'Polineuropatía Axonal Severa como Manifestación Incapacitante de Lupus Eritematoso Sistémico con Anticuerpos Antinucleares Negativos',
   ['Jessica Morales Holguin', 'Nestor Fabian Sanabria Duarte', 'Jhonatan Padilla Navarro', 'Karen Milagros Pérez Molinares', 'José Ángel Salas Siado']),
- ('Infarto_esplenico_SAF', 'Infarto esplénico como manifestación de síndrome antifosfolípido con anticuerpos IgM aislados en lupus de inicio tardío: reporte de caso',
+ ('Infarto_esplenico_SAF', 'Infarto Esplénico como Manifestación de Síndrome Antifosfolípido con Anticuerpos IgM Aislados en Lupus de Inicio Tardío',
   ['Jhonatan Padilla Navarro', 'Nestor Fabian Sanabria Duarte', 'Jessica Morales Holguin', 'Edison Hernández Ebradh', 'José Ángel Salas Siado']),
- ('Lupus_discoide_diez_puntos', 'Lupus cutáneo con lupus sistémico de laboratorio: cuando diez puntos no cuentan toda la historia. Reporte de caso',
+ ('Lupus_discoide_diez_puntos', 'Lupus Cutáneo con Lupus Sistémico de Laboratorio: Cuando Diez Puntos no Cuentan Toda la Historia',
   ['Manuel Alejandro Pertuz Garcia', 'Nestor Fabian Sanabria Duarte', 'José Ángel Salas Siado']),
- ('Escleromalacia_perforante', 'Escleromalacia perforante grave sin enfermedad autoinmune sistémica identificable: un dilema terapéutico para el reumatólogo. Reporte de caso',
+ ('Escleromalacia_perforante', 'Escleromalacia Perforante Grave sin Enfermedad Autoinmune Sistémica Identificable: Un Dilema Terapéutico para el Reumatólogo',
   ['Erlinda Esther Rivera Pertuz', 'Nestor Fabian Sanabria Duarte', 'José Ángel Salas Siado']),
 ]
 INK = (0, 0, 0)

@@ -1,0 +1,32 @@
+{
+ "title": "Dermatomiositis Juvenil Anti-Mi-2 de Curso Policíclico con Respuesta Repetida a Inmunoglobulina Intravenosa",
+ "authors": "Nestor Fabian Sanabria Duarte¹, José Ángel Salas Siado², Sandra Sofía Sánchez Hernández¹, Juan Camilo Tafur Vidal¹",
+ "affiliations": ["¹Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.", "²Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."],
+ "sections": [
+  ["Introducción", ["Los anticuerpos anti-Mi-2 definen un fenotipo de dermatomiositis juvenil (DMJ) con compromiso muscular prominente, bajo riesgo de enfermedad pulmonar intersticial y de cáncer, y buena respuesta al tratamiento. Describimos un curso grave y policíclico en este fenotipo, con respuesta repetida a la inmunoglobulina intravenosa (IGIV)."]],
+  ["Materiales y métodos", ["Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, los laboratorios, la biopsia muscular, la resonancia magnética (RM) y la evolución entre diciembre de 2024 y noviembre de 2026, y se aplicaron los criterios de la European Alliance of Associations for Rheumatology y American College of Rheumatology (EULAR/ACR) 2017. Se buscó en PubMed evidencia sobre IGIV y rituximab en dermatomiositis refractaria. Se obtuvo consentimiento informado."]],
+  ["Resultados y discusión", ["Mujer con DMJ diagnosticada a los 17 años por signo de Gottron, debilidad proximal 3/5, disfagia, creatina quinasa (CK) de 12.588 U/L, anti-Mi-2α/β positivo y biopsia con miopatía inflamatoria (EULAR/ACR 2017: 9,6 puntos). Respondió a IGIV tras una respuesta incompleta a glucocorticoides y azatioprina, y recayó tres veces al suspender el micofenolato o descender el glucocorticoide (Tabla 1). A los 19 años ingresó con fuerza 2/5, sin marcha, CK de 5.720 U/L y facies cushingoide; la RM de muslos con edema muscular difuso y fascial orientó a actividad inflamatoria y no a miopatía esteroidea. Se descartó superposición con lupus (anti-ADN, complemento y antifosfolípidos normales). Tras cinco pulsos de metilprednisolona la CK repuntó y reapareció la disfagia; con IGIV mensual, al tercer ciclo la CK fue de 202 U/L, la disfagia se resolvió y caminó con apoyo.", "Elegimos IGIV por la respuesta previa, la disfagia y el ensayo ProDERM, que demostró su eficacia en dermatomiositis activa; su análisis de seguridad (2024) recomienda infusión lenta por el riesgo trombótico. En DMJ corticorresistente, una cohorte con modelos estructurales marginales confirmó que la IGIV acelera el control de la enfermedad. El rituximab es una alternativa razonable: aunque el ensayo RIM no cumplió su objetivo primario, el anti-Mi-2 predijo una mejoría más rápida y es el biológico preferido por reumatólogos pediatras ante refractariedad. Lo reservamos para persistencia de actividad o dependencia de IGIV. Limitaciones: caso único, glucocorticoides concomitantes y seguimiento corto."]],
+  ["Conclusión", ["El fenotipo anti-Mi-2 no excluye un curso grave y policíclico. La CK y la RM diferencian la recaída de la miopatía esteroidea. La IGIV es un rescate eficaz, en especial con disfagia, y el rituximab, una alternativa sustentada por el valor predictivo del anti-Mi-2."]]
+ ],
+ "annexes": [
+  {"type": "table", "title": "Tabla 1. Evolución clínica y tratamiento", "colW": [0.13, 0.14, 0.38, 0.35],
+   "header": ["Fecha", "Evento", "Hallazgos", "Tratamiento y respuesta"],
+   "rows": [
+    ["Ene 2025", "Diagnóstico (17 años)", "Fuerza 3/5, disfagia, CK 12.588 U/L, anti-Mi-2α/β, biopsia con miopatía inflamatoria", "Metilprednisolona, prednisolona y azatioprina: respuesta incompleta; IGIV 2 g/kg: recupera la deglución"],
+    ["Oct 2025", "Recaída 1", "Mialgias, debilidad proximal, CK 2.760 U/L", "Aumento del glucocorticoide y micofenolato: mejoría"],
+    ["Dic 2025", "Recaída 2", "Tras suspender micofenolato: fuerza 4/5, CK 1.399 U/L", "Pulsos de metilprednisolona y reinicio de micofenolato: CK 393 U/L"],
+    ["May 2026", "Recaída 3", "En descenso del glucocorticoide: CK 11.284 U/L, LDH 1.067 U/L, aldolasa 39,2 U/L", "Pulsos de metilprednisolona"],
+    ["Ago 2026", "Recaída 4 (19 años)", "Fuerza 2/5, sin marcha, CK 5.720 U/L; RM con edema muscular y fascial; sin enfermedad pulmonar intersticial", "Metilprednisolona × 5: CK 2.073 → 3.492 U/L y disfagia; IGIV cada 4 semanas"],
+    ["Tercer ciclo", "Respuesta", "CK 202 U/L, disfagia resuelta, fuerza 4/5, marcha con apoyo", "IGIV hasta 6 meses; rituximab si persiste actividad o dependencia"]],
+   "note": "CK: creatina quinasa; IGIV: inmunoglobulina intravenosa; LDH: lactato deshidrogenasa; RM: resonancia magnética."}
+ ],
+ "refs": [
+  "Pinal-Fernandez I, Mecoli CA, Casal-Dominguez M, Pak K, Hosono Y, Huapaya J, et al. More prominent muscle involvement in patients with dermatomyositis with anti-Mi2 autoantibodies. Neurology. 2019;93(19):e1768-77.",
+  "Aggarwal R, Charles-Schoeman C, Schessl J, Bata-Csörgő Z, Dimachkie MM, Griger Z, et al. Trial of intravenous immune globulin in dermatomyositis. N Engl J Med. 2022;387(14):1264-78.",
+  "Aggarwal R, Schessl J, Charles-Schoeman C, Bata-Csörgő Z, Dimachkie MM, Griger Z, et al. Safety and tolerability of intravenous immunoglobulin in patients with active dermatomyositis: results from the randomised, placebo-controlled ProDERM study. Arthritis Res Ther. 2024;26:27.",
+  "Lam CG, Manlhiot C, Pullenayegum EM, Feldman BM. Efficacy of intravenous Ig therapy in juvenile dermatomyositis. Ann Rheum Dis. 2011;70(12):2089-94.",
+  "Oddis CV, Reed AM, Aggarwal R, Rider LG, Ascherman DP, Levesque MC, et al. Rituximab in the treatment of refractory adult and juvenile dermatomyositis and adult polymyositis: a randomized, placebo-phase trial. Arthritis Rheum. 2013;65(2):314-24.",
+  "Aggarwal R, Bandos A, Reed AM, Ascherman DP, Barohn RJ, Feldman BM, et al. Predictors of clinical improvement in rituximab-treated refractory adult and juvenile dermatomyositis and adult polymyositis. Arthritis Rheumatol. 2014;66(3):740-9.",
+  "Sherman MA, Kim H, Banschbach K, Brown A, Gewanter HL, Lang B, et al. Treatment escalation patterns to start biologics in refractory moderate juvenile dermatomyositis among members of the Childhood Arthritis and Rheumatology Research Alliance. Pediatr Rheumatol Online J. 2023;21(1):3."
+ ]
+}
