@@ -1,22 +1,81 @@
 {
  "title": "Infarto Esplénico como Manifestación de Síndrome Antifosfolípido con Anticuerpos IgM Aislados en Lupus de Inicio Tardío",
  "authors": "Jhonatan Padilla Navarro¹, Nestor Fabian Sanabria Duarte¹, Jessica Morales Holguin¹, Edison Hernández Ebradh², José Ángel Salas Siado³",
- "affiliations": ["¹Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.", "²Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.", "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."],
+ "affiliations": [
+  "¹Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.",
+  "²Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.",
+  "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."
+ ],
  "sections": [
-  ["Introducción", ["El síndrome antifosfolípido (SAF) empeora el pronóstico del lupus eritematoso sistémico (LES). Los criterios del American College of Rheumatology y la European Alliance of Associations for Rheumatology (ACR/EULAR) 2023 asignan a la anticardiolipina (aCL) y la anti-β2-glicoproteína I (aβ2GPI) IgM aisladas solo 1 de los 3 puntos de laboratorio requeridos, mientras que los criterios de Sydney las aceptan."]],
-  ["Materiales y métodos", ["Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, la tomografía abdominal y los anticuerpos antifosfolípidos seriados (julio a octubre de 2026). Se aplicaron los criterios de Sydney y ACR/EULAR 2023 y se consultaron las recomendaciones EULAR. Se obtuvo consentimiento informado."]],
-  ["Resultados y discusión", ["Mujer de 63 años con LES diagnosticado en julio de 2026, con aCL IgM 69,4 U/mL y aβ2GPI IgM >200 UR/mL, con IgG y anticoagulante lúpico negativos. Reingresó con livedo reticularis, ascitis, hemoglobina de 8,6 g/dL, plaquetas de 46.000/µL sin esquistocitos, Coombs directo positivo, proteinuria de 3,8 g/24 h, albúmina de 2,33 g/dL y C3 y C4 bajos. La tomografía mostró una lesión periférica en cuña en el bazo, compatible con infarto esplénico (Figura 1). Se descartaron embolia cardíaca (ecocardiograma normal), trombosis o hipertensión portal (Doppler normal) y microangiopatía trombótica. A las 12 semanas persistió la doble positividad IgM: cumplía Sydney, pero no ACR/EULAR 2023 (Tabla 1). Se consideró un SAF clínico secundario a LES y recibió metilprednisolona, hidroxicloroquina, micofenolato y enoxaparina como puente a warfarina, con razón internacional normalizada (INR) objetivo de 2 a 3; a las 2 semanas, las plaquetas eran de 239.000/µL y la hemoglobina de 10,0 g/dL.", "En el LES se recomienda buscar anticuerpos antifosfolípidos desde el diagnóstico, por su asociación con trombosis. Los criterios ACR/EULAR 2023 ganan especificidad a costa de sensibilidad y fueron diseñados para clasificar, no para diagnosticar. Ante una trombosis en un sitio inusual con un perfil IgM persistente y de título alto, se anticoaguló con antagonista de la vitamina K, como recomienda EULAR. Limitaciones: sin biopsia renal y seguimiento corto."]],
-  ["Conclusión", ["Un perfil IgM aislado y persistente con trombosis puede cumplir Sydney y no ACR/EULAR 2023. Los criterios de clasificación no sustituyen el juicio clínico en la decisión de anticoagular."]]
+  [
+   "Introducción",
+   [
+    "El síndrome antifosfolípido (SAF) empeora el pronóstico del lupus eritematoso sistémico (LES). Los criterios del American College of Rheumatology y la European Alliance of Associations for Rheumatology (ACR/EULAR) 2023 asignan a la anticardiolipina (aCL) y la anti-β2-glicoproteína I (aβ2GPI) IgM aisladas solo 1 de los 3 puntos de laboratorio requeridos, mientras que los criterios de Sydney las aceptan."
+   ]
+  ],
+  [
+   "Materiales y métodos",
+   [
+    "Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, la tomografía abdominal, el estudio de fuentes embólicas y de trombosis portal y los anticuerpos antifosfolípidos seriados (julio a octubre de 2026). Se aplicaron los criterios de Sydney y ACR/EULAR 2023 y las recomendaciones EULAR. Se obtuvo consentimiento informado."
+   ]
+  ],
+  [
+   "Resultados y discusión",
+   [
+    "Mujer de 63 años con LES diagnosticado en julio de 2026, con aCL IgM de 69,4 U/mL y aβ2GPI IgM >200 UR/mL, e IgG y anticoagulante lúpico negativos. En septiembre reingresó con livedo reticularis, ascitis, hemoglobina de 8,6 g/dL, plaquetas de 46.000/µL sin esquistocitos, Coombs directo positivo, proteinuria de 3,8 g/24 h, albúmina de 2,33 g/dL y C3 y C4 bajos. La tomografía mostró un infarto esplénico periférico en cuña (Figura 1). Se descartaron embolia cardíaca (ecocardiograma normal), trombosis o hipertensión portal (Doppler normal y gradiente de albúmina sérica-ascitis <1,1) y microangiopatía trombótica. A las 12 semanas persistió la doble positividad IgM: cumplía Sydney, pero no ACR/EULAR 2023 (Tabla 1). Se consideró un SAF clínico secundario a LES y recibió metilprednisolona, hidroxicloroquina y micofenolato por nefritis lúpica presunta (biopsia rechazada), y enoxaparina como puente a warfarina, con razón internacional normalizada (INR) objetivo de 2 a 3. A las 2 semanas, las plaquetas eran de 239.000/µL.",
+    "En su validación, ACR/EULAR 2023 alcanzó una especificidad del 99 % frente al 86 % de Sydney, pero una sensibilidad del 84 % frente al 99 %, y fue diseñado para clasificar, no para diagnosticar. Ante una trombosis en un sitio inusual, con perfil IgM persistente y de título alto, se anticoaguló con antagonista de la vitamina K, como recomienda EULAR. Limitaciones: sin biopsia renal y seguimiento corto."
+   ]
+  ],
+  [
+   "Conclusión",
+   [
+    "Un perfil IgM aislado y persistente con trombosis puede cumplir Sydney y no ACR/EULAR 2023. Los criterios de clasificación no sustituyen el juicio clínico en la decisión de anticoagular."
+   ]
+  ]
  ],
  "annexes": [
-  {"type": "figure", "path": "/home/user/nes/panlar2027/caso2_figura1_TC_infarto_esplenico.png", "caption": "Figura 1. Tomografía abdominal con contraste: área hipodensa periférica en el bazo (flechas), compatible con infarto esplénico. (A) Corte coronal; (B) corte axial."},
-  {"type": "table", "title": "Tabla 1. Clasificación según Sydney 2006 y ACR/EULAR 2023", "colW": [0.42, 0.26, 0.32],
-   "header": ["Hallazgo de la paciente", "Sydney 2006", "ACR/EULAR 2023"],
+  {
+   "type": "figure",
+   "path": "/home/user/nes/panlar2027/caso2_figura1_TC_infarto_esplenico.png",
+   "caption": "Figura 1. Tomografía abdominal con contraste: área hipodensa periférica en el bazo (flechas), compatible con infarto esplénico. (A) Corte coronal; (B) corte axial."
+  },
+  {
+   "type": "table",
+   "title": "Tabla 1. Clasificación según Sydney 2006 y ACR/EULAR 2023",
+   "colW": [
+    0.42,
+    0.26,
+    0.32
+   ],
+   "header": [
+    "Hallazgo de la paciente",
+    "Sydney 2006",
+    "ACR/EULAR 2023"
+   ],
    "rows": [
-    ["Infarto esplénico", "Cumple", "4 puntos (cumple)"],
-    ["aCL y aβ2GPI IgM persistentes a 12 semanas", "Cumple", "1 punto (no cumple)"],
-    ["¿Clasifica como SAF?", "Sí", "No"]],
-   "note": "ACR/EULAR 2023 exige al menos 3 puntos en el dominio de laboratorio. aCL: anticardiolipina; aβ2GPI: anti-β2-glicoproteína I; SAF: síndrome antifosfolípido."}
+    [
+     "Infarto esplénico",
+     "Cumple",
+     "4 puntos (cumple)"
+    ],
+    [
+     "aCL y aβ2GPI IgM persistentes a 12 semanas",
+     "Cumple",
+     "1 punto (no cumple)"
+    ],
+    [
+     "¿Clasifica como SAF?",
+     "Sí",
+     "No"
+    ],
+    [
+     "Sensibilidad / especificidad en la validación",
+     "99 % / 86 %",
+     "84 % / 99 %"
+    ]
+   ],
+   "note": "ACR/EULAR 2023 exige al menos 3 puntos en el dominio de laboratorio. aCL: anticardiolipina; aβ2GPI: anti-β2-glicoproteína I; SAF: síndrome antifosfolípido."
+  }
  ],
  "refs": [
   "Barbhaiya M, Zuily S, Naden R, Hendry A, Manneville F, Amigo MC, et al. The 2023 ACR/EULAR antiphospholipid syndrome classification criteria. Arthritis Rheumatol. 2023;75(10):1687-702.",
