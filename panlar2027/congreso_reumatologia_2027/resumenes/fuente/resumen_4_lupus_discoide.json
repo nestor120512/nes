@@ -1,24 +1,107 @@
 {
  "title": "Lupus Cutáneo con Lupus Sistémico de Laboratorio: Cuando Diez Puntos no Cuentan Toda la Historia",
  "authors": "Manuel Alejandro Pertuz Garcia¹, Nestor Fabian Sanabria Duarte², José Ángel Salas Siado³",
- "affiliations": ["¹Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.", "²Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.", "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."],
+ "affiliations": [
+  "¹Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.",
+  "²Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.",
+  "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."
+ ],
  "sections": [
-  ["Introducción", ["En los criterios de la European Alliance of Associations for Rheumatology y American College of Rheumatology (EULAR/ACR) 2019, el lupus eritematoso discoide (LED) aporta 4 puntos y el anti-ADN de doble cadena 6, por lo que una enfermedad limitada a la piel puede clasificarse como lupus eritematoso sistémico (LES). La literatura reciente describe este fenotipo como lupus cutáneo con LES de laboratorio."]],
-  ["Materiales y métodos", ["Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, la biopsia de piel y los estudios inmunológicos, hematológicos y urinarios (2026). Se aplicaron los criterios ACR 1997, de las Systemic Lupus International Collaborating Clinics (SLICC) 2012 y EULAR/ACR 2019, y se buscó en PubMed evidencia sobre progresión del lupus cutáneo a LES. Se obtuvo consentimiento informado."]],
-  ["Resultados y discusión", ["Mujer de 67 años con lesiones faciales asintomáticas de ocho meses: placas eritematovioláceas en cejas, mejillas, dorso nasal y labio superior, con alopecia cicatricial de las cejas (Figura 1). La revisión por sistemas fue negativa. La biopsia mostró dermatitis de interfase vacuolar, infiltrado perianexial y mucina, compatible con LED. Los anticuerpos antinucleares (ANA) fueron 1:640 y el anti-ADN de doble cadena positivo 1:80 por Crithidia luciliae, con complemento, hemograma, creatinina y uroanálisis normales. Sumó 10 puntos EULAR/ACR 2019, pero solo 3 de 4 criterios ACR 1997 y SLICC 2012 (Tabla 1). Recibió hidroxicloroquina, tacrolimus y mometasona tópicos y fotoprotección, con mejoría importante; no se consideraron necesarios glucocorticoides sistémicos ni otros inmunosupresores.", "Los criterios clasifican, no diagnostican, y los 6 puntos del anti-ADN exigen un ensayo con especificidad ≥90 %: Crithidia luciliae suele cumplirlo, pero el resultado debe confirmarse. En 184 pacientes con lupus cutáneo, el 14,7 % cumplía EULAR/ACR 2019 con compromiso orgánico nulo o leve a 58 meses; en otra cohorte, el 25 % con LES de laboratorio progresó a LES grave, frente al 4 % con lupus cutáneo aislado, aunque con una mediana de 23 años. Los ANA ≥1:320 son el principal predictor de progresión a LES grave, lo que justifica una vigilancia periódica. Limitaciones: anti-ADN en una sola determinación y seguimiento corto."]],
-  ["Conclusión", ["Cumplir criterios de clasificación no equivale a tener enfermedad sistémica, pero puede tener valor pronóstico: se trata la piel y se vigila la progresión."]]
+  [
+   "Introducción",
+   [
+    "En los criterios de la European Alliance of Associations for Rheumatology y el American College of Rheumatology (EULAR/ACR) 2019, el lupus eritematoso discoide (LED) aporta 4 puntos y el anti-ADN de doble cadena 6; así, una enfermedad limitada a la piel puede clasificarse como lupus eritematoso sistémico (LES). La literatura reciente describe este fenotipo como lupus cutáneo con LES de laboratorio."
+   ]
+  ],
+  [
+   "Materiales y métodos",
+   [
+    "Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, la biopsia de piel y los estudios inmunológicos, hematológicos y urinarios (junio a septiembre de 2026). Se aplicaron los criterios ACR 1997, de las Systemic Lupus International Collaborating Clinics (SLICC) 2012 y EULAR/ACR 2019, y se buscó en PubMed evidencia sobre la progresión del lupus cutáneo a LES. Se obtuvo consentimiento informado."
+   ]
+  ],
+  [
+   "Resultados y discusión",
+   [
+    [
+     "Mujer de 67 años con lesiones faciales asintomáticas de ocho meses: placas eritematovioláceas en cejas, mejillas, dorso nasal y labio superior, con alopecia cicatricial de las cejas (Figura 1). No tenía manifestaciones extracutáneas. La biopsia mostró dermatitis de interfase vacuolar, infiltrado perianexial y mucina, compatible con LED. Los anticuerpos antinucleares (ANA) fueron 1:640 y el anti-ADN de doble cadena, positivo 1:80 por ",
+     {
+      "text": "Crithidia luciliae",
+      "italics": true
+     },
+     ", con complemento, hemograma, creatinina y uroanálisis normales. Sumó 10 puntos EULAR/ACR 2019, pero solo 3 de 4 criterios ACR 1997 y SLICC 2012 (Tabla 1). Recibió hidroxicloroquina, tacrolimus y mometasona tópicos y fotoprotección, con mejoría importante, sin glucocorticoides sistémicos ni inmunosupresores."
+    ],
+    [
+     "Los criterios clasifican, no diagnostican, y el anti-ADN exige un ensayo con especificidad ≥90 %, que ",
+     {
+      "text": "Crithidia luciliae",
+      "italics": true
+     },
+     " suele cumplir, aunque debe confirmarse. En 184 pacientes con lupus cutáneo confirmado por biopsia, el 14,7 % cumplía EULAR/ACR 2019, con compromiso orgánico nulo o leve a 58 meses. En otra cohorte, el 25 % de los pacientes con LES de laboratorio progresó a LES grave, frente al 4 % con lupus cutáneo aislado, aunque su mediana de edad era de 23 años. Los ANA ≥1:320 son el principal predictor de progresión a LES grave y justifican una vigilancia periódica. Limitaciones: anti-ADN medido una sola vez y seguimiento corto."
+    ]
+   ]
+  ],
+  [
+   "Conclusión",
+   [
+    "Cumplir criterios de clasificación no equivale a tener enfermedad sistémica, pero puede tener valor pronóstico: se trata la piel y se vigila la progresión."
+   ]
+  ]
  ],
  "annexes": [
-  {"type": "figure", "path": "/home/user/nes/panlar2027/posters_jornadas/caso_LED_figura1.jpg", "caption": "Figura 1. Lupus eritematoso discoide facial. Vista frontal (A) y oblicua (B): placas eritematovioláceas en punta y dorso nasal, máculas hiperpigmentadas en el labio superior y compromiso de los arcos ciliares."},
-  {"type": "table", "title": "Tabla 1. Clasificación de lupus eritematoso sistémico en la paciente", "colW": [0.34, 0.2, 0.2, 0.26],
-   "header": ["Hallazgo", "ACR 1997", "SLICC 2012", "EULAR/ACR 2019"],
+  {
+   "type": "figure",
+   "path": "/home/user/nes/panlar2027/posters_jornadas/caso_LED_figura1.jpg",
+   "caption": "Figura 1. Lupus eritematoso discoide facial. Vista frontal (A) y oblicua (B): placas eritematovioláceas en punta y dorso nasal, máculas hiperpigmentadas en el labio superior y compromiso de los arcos ciliares."
+  },
+  {
+   "type": "table",
+   "title": "Tabla 1. Clasificación de lupus eritematoso sistémico en la paciente",
+   "colW": [
+    0.34,
+    0.2,
+    0.2,
+    0.26
+   ],
+   "header": [
+    "Hallazgo",
+    "ACR 1997",
+    "SLICC 2012",
+    "EULAR/ACR 2019"
+   ],
    "rows": [
-    ["Lupus discoide", "1 criterio", "1 criterio", "4 puntos"],
-    ["ANA 1:640", "1 criterio", "1 criterio", "Criterio de entrada"],
-    ["Anti-ADN de doble cadena", "1 criterio", "1 criterio", "6 puntos"],
-    ["Total", "3 de 4", "3 de 4", "10 de 10"],
-    ["¿Clasifica como LES?", "No", "No", "Sí"]],
-   "note": "ANA: anticuerpos antinucleares; LES: lupus eritematoso sistémico; SLICC: Systemic Lupus International Collaborating Clinics."}
+    [
+     "Lupus discoide",
+     "1 criterio",
+     "1 criterio",
+     "4 puntos"
+    ],
+    [
+     "ANA 1:640",
+     "1 criterio",
+     "1 criterio",
+     "Criterio de entrada"
+    ],
+    [
+     "Anti-ADN de doble cadena",
+     "1 criterio",
+     "1 criterio",
+     "6 puntos"
+    ],
+    [
+     "Total",
+     "3 de 4 (no cumple)",
+     "3 de 4 (no cumple)",
+     "10 puntos (umbral: 10)"
+    ],
+    [
+     "¿Clasifica como LES?",
+     "No",
+     "No",
+     "Sí"
+    ]
+   ],
+   "note": "ANA: anticuerpos antinucleares; LES: lupus eritematoso sistémico; SLICC: Systemic Lupus International Collaborating Clinics."
+  }
  ],
  "refs": [
   "Aringer M, Costenbader K, Daikh D, Brinks R, Mosca M, Ramsey-Goldman R, et al. 2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus. Arthritis Rheumatol. 2019;71(9):1400-12.",
