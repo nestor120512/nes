@@ -1,23 +1,81 @@
 {
  "title": "Polineuropatía Axonal Severa como Manifestación Incapacitante de Lupus Eritematoso Sistémico con Anticuerpos Antinucleares Negativos",
  "authors": "Jessica Morales Holguin¹, Nestor Fabian Sanabria Duarte¹, Jhonatan Padilla Navarro¹, Karen Milagros Pérez Molinares², José Ángel Salas Siado³",
- "affiliations": ["¹Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.", "²Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.", "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."],
+ "affiliations": [
+  "¹Programa de Especialización en Medicina Interna, Universidad Libre, Barranquilla, Colombia.",
+  "²Programa de Especialización en Medicina Interna, Universidad Metropolitana, Barranquilla, Colombia.",
+  "³Investigación Médica Atlántico (IMA) y Clínica General del Norte, Barranquilla, Colombia."
+ ],
  "sections": [
-  ["Introducción", ["La polineuropatía es un síndrome neuropsiquiátrico infrecuente del lupus eritematoso sistémico (LES) y su atribución exige excluir otras causas. El LES con anticuerpos antinucleares (ANA) negativos es raro y no cumple el criterio de entrada de la European Alliance of Associations for Rheumatology y American College of Rheumatology (EULAR/ACR) 2019, aunque los criterios de las Systemic Lupus International Collaborating Clinics (SLICC) 2012 permiten clasificarlo."]],
-  ["Materiales y métodos", ["Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, los laboratorios, la electromiografía, la resonancia cerebral y la biopsia renal (julio a noviembre de 2026). Se aplicaron las definiciones ACR de lupus neuropsiquiátrico y los criterios SLICC 2012 y EULAR/ACR 2019, y se buscó en PubMed evidencia sobre el tratamiento de las manifestaciones raras del LES. Se obtuvo consentimiento informado."]],
-  ["Resultados y discusión", ["Mujer de 33 años hospitalizada por hemorragia digestiva y pancitopenia, con poliartralgias inflamatorias y alopecia. Desde seis semanas antes presentaba parestesias y debilidad progresiva hasta perder la marcha independiente. La electromiografía mostró una polineuropatía sensitivo-motora axonal severa, sin mononeuritis múltiple. Los ANA por inmunofluorescencia en células HEp-2 fueron negativos dos veces; el anti-ADN de doble cadena fue positivo por Crithidia luciliae, con C3 y C4 bajos, leucopenia, trombocitopenia, derrame pericárdico y proteinuria de 1.732 mg/24 h. Se excluyeron otras causas de neuropatía (Tabla 1). Pese a prednisolona, hidroxicloroquina, azatioprina y micofenolato, perdió la marcha. Antes de disponer de la biopsia renal recibió metilprednisolona 500 mg/día por 3 días y rituximab 1.000 mg los días 1 y 15; unos 7 días después recuperó la marcha independiente, con síntomas sensitivos persistentes. En el seguimiento, la biopsia renal mostró nefritis lúpica clase IV + V.", "Los ANA negativos por la técnica de referencia impedían la clasificación EULAR/ACR 2019, pero el perfil cumplía SLICC 2012 y la biopsia confirmó el diagnóstico: los criterios de clasificación no sustituyen el juicio clínico. La polineuropatía axonal solo pudo atribuirse al LES tras una exclusión sistemática. Un consenso internacional de expertos (2025) sobre manifestaciones raras del LES apoya los pulsos de glucocorticoides y, en formas graves o refractarias, el rituximab o la ciclofosfamida. Limitación: seguimiento aún corto."]],
-  ["Conclusión", ["La polineuropatía axonal severa puede ser una manifestación incapacitante del LES, incluso con ANA negativos. Tras excluir otras causas, la pérdida de la marcha justificó intensificar la inmunosupresión, con recuperación funcional."]]
+  [
+   "Introducción",
+   [
+    "La polineuropatía es un síndrome neuropsiquiátrico infrecuente del lupus eritematoso sistémico (LES) y su atribución exige excluir otras causas. El LES con anticuerpos antinucleares (ANA) negativos es raro y no cumple el criterio de entrada de la European Alliance of Associations for Rheumatology y el American College of Rheumatology (EULAR/ACR) 2019, aunque los criterios de las Systemic Lupus International Collaborating Clinics (SLICC) 2012 permiten clasificarlo."
+   ]
+  ],
+  [
+   "Materiales y métodos",
+   [
+    "Reporte de caso descriptivo y retrospectivo, elaborado según la guía CARE. Se revisaron la historia clínica, los laboratorios, la electromiografía, la resonancia cerebral y la biopsia renal (julio a noviembre de 2026). Se aplicaron la nomenclatura ACR de lupus neuropsiquiátrico y los criterios SLICC 2012 y EULAR/ACR 2019, y se buscó en PubMed evidencia terapéutica en manifestaciones raras del LES. Se obtuvo consentimiento informado."
+   ]
+  ],
+  [
+   "Resultados y discusión",
+   [
+    [
+     "Mujer de 33 años hospitalizada en julio de 2026 por hemorragia digestiva y pancitopenia, con poliartralgias inflamatorias y alopecia. Desde seis semanas antes presentaba parestesias y debilidad progresiva hasta perder la marcha independiente. La electromiografía mostró una polineuropatía sensitivo-motora axonal severa, sin mononeuritis múltiple. Los ANA por inmunofluorescencia (HEp-2) fueron negativos dos veces; el anti-ADN de doble cadena fue positivo 1:40 por ",
+     {
+      "text": "Crithidia luciliae",
+      "italics": true
+     },
+     ", con C3 y C4 bajos, leucopenia, trombocitopenia, derrame pericárdico y proteinuria de 1.732 mg/24 h. Se excluyeron otras causas de neuropatía (Tabla 1). Pese a prednisolona, hidroxicloroquina, azatioprina y micofenolato, perdió la marcha. Sin esperar la biopsia renal, recibió metilprednisolona 500 mg/día por 3 días y rituximab 1.000 mg los días 1 y 15; unos 7 días después recuperó la marcha independiente, con síntomas sensitivos residuales. En el seguimiento, la biopsia renal mostró nefritis lúpica clase IV + V."
+    ],
+    "Los ANA negativos por la técnica de referencia impedían la clasificación EULAR/ACR 2019, pero el perfil cumplía SLICC 2012 y la biopsia confirmó el diagnóstico: los criterios de clasificación no sustituyen el juicio clínico. Atribuir la polineuropatía al LES exigió una exclusión sistemática. El consenso internacional de Arnaud et al. (2025) sobre manifestaciones raras del LES apoya los pulsos de glucocorticoides y, en formas graves o refractarias, el rituximab o la ciclofosfamida. Limitación: seguimiento aún corto."
+   ]
+  ],
+  [
+   "Conclusión",
+   [
+    "La polineuropatía axonal severa puede ser una manifestación incapacitante del LES, incluso con ANA negativos. Tras excluir otras causas, la pérdida de la marcha justificó intensificar la inmunosupresión, con recuperación funcional."
+   ]
+  ]
  ],
  "annexes": [
-  {"type": "table", "title": "Tabla 1. Estudios y hallazgos por dominio", "colW": [0.22, 0.78],
-   "header": ["Dominio", "Hallazgos"],
+  {
+   "type": "table",
+   "title": "Tabla 1. Estudios y hallazgos por dominio",
+   "colW": [
+    0.22,
+    0.78
+   ],
+   "header": [
+    "Dominio",
+    "Hallazgos"
+   ],
    "rows": [
-    ["Inmunológico", "ANA por inmunofluorescencia indirecta en células HEp-2 negativos en dos determinaciones; anti-ADN de doble cadena positivo (Crithidia luciliae 1:40); C3 y C4 bajos; antígenos nucleares extraíbles, anticuerpos antifosfolípidos y anticoagulante lúpico negativos"],
-    ["Hematológico", "Hemoglobina 10,6 g/dL; leucocitos 1.890/µL; plaquetas 75.000/µL; médula ósea sin población neoplásica"],
-    ["Renal", "Proteinuria 1.732,5 mg/24 h; creatinina 0,62 mg/dL; biopsia: nefritis lúpica clase IV + V"],
-    ["Neurológico", "Electromiografía: polineuropatía sensitivo-motora axonal severa y difusa; resonancia cerebral: cambios microangiopáticos"],
-    ["Causas alternativas excluidas", "Vitamina B12, folato, hormona estimulante de la tiroides y creatina quinasa normales; virus de la inmunodeficiencia humana, hepatitis B y C y sífilis negativos; anticuerpos anticitoplasma de neutrófilo negativos; sin componente monoclonal"]],
-   "note": "ANA: anticuerpos antinucleares."}
+    [
+     "Inmunológico",
+     "ANA por inmunofluorescencia indirecta en células HEp-2 negativos en dos determinaciones; anti-ADN de doble cadena positivo (Crithidia luciliae 1:40); C3 y C4 bajos; antígenos nucleares extraíbles, anticuerpos antifosfolípidos y anticoagulante lúpico negativos"
+    ],
+    [
+     "Hematológico",
+     "Hemoglobina 10,6 g/dL; leucocitos 1.890/µL; plaquetas 75.000/µL; médula ósea sin población neoplásica"
+    ],
+    [
+     "Renal",
+     "Proteinuria 1.732,5 mg/24 h; creatinina 0,62 mg/dL; biopsia: nefritis lúpica clase IV + V"
+    ],
+    [
+     "Neurológico",
+     "Electromiografía: polineuropatía sensitivo-motora axonal severa y difusa; resonancia cerebral: cambios microangiopáticos"
+    ],
+    [
+     "Causas alternativas excluidas",
+     "Vitamina B12, folato, hormona estimulante de la tiroides y creatina quinasa normales; virus de la inmunodeficiencia humana, hepatitis B y C y sífilis negativos; anticuerpos anticitoplasma de neutrófilo negativos; sin componente monoclonal"
+    ]
+   ],
+   "note": "ANA: anticuerpos antinucleares."
+  }
  ],
  "refs": [
   "ACR Ad Hoc Committee on Neuropsychiatric Lupus Nomenclature. The American College of Rheumatology nomenclature and case definitions for neuropsychiatric lupus syndromes. Arthritis Rheum. 1999;42(4):599-608.",
