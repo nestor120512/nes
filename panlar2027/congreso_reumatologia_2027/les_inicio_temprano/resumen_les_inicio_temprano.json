@@ -1,0 +1,28 @@
+{
+ "title": "Lupus Eritematoso Sistémico de Inicio Temprano entre los 18 y 26 Años: Serie de Casos en Barranquilla",
+ "authors": "José Ángel Salas Siado, Karen Milagros Pérez Molinares, Edison Hernández Ebradh, Nestor Fabian Sanabria Duarte, Eyver Enrique Ibarra Olivella, María Fernanda Torres Ferias",
+ "affiliations": ["Organización Clínica General del Norte – Zentria; Investigación Médica Atlántico (IMA); Servicio de Reumatología y Medicina Interna. Barranquilla, Colombia."],
+ "sections": [
+  ["Introducción", ["El lupus eritematoso sistémico (LES) de inicio temprano se asocia con un fenotipo más activo, mayor compromiso renal y un perfil serológico más intenso que el de inicio tardío. En el Caribe colombiano hay pocos datos sobre los adultos jóvenes. Nuestro objetivo fue describir las características clínicas e inmunológicas de pacientes diagnosticados entre los 18 y 26 años."]],
+  ["Materiales y métodos", ["Serie de casos descriptiva con recolección retrospectiva de datos de 12 pacientes con LES clasificado por los criterios de la European Alliance of Associations for Rheumatology y el American College of Rheumatology (EULAR/ACR) 2019, atendidos en un centro hospitalario de Barranquilla. Se registraron sexo, edad al diagnóstico, manifestaciones clínicas, hemograma, anticuerpos antinucleares (ANA), anti-ADN de doble cadena, C3, C4, antirribonucleoproteína (anti-RNP), proteinuria y actividad por el Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K). Las variables cualitativas se describieron con frecuencias y las cuantitativas con media y desviación estándar o mediana y rango intercuartílico, según la prueba de Shapiro-Wilk, en el programa SPSS 27."]],
+  ["Resultados y discusión", ["Once pacientes fueron mujeres (91,7 %) y la edad media al diagnóstico fue de 21,4 ± 2,6 años (Tabla 1). La manifestación más frecuente fue la articular (75,0 %), similar al 73-77 % descrito en otras series, seguida del trastorno renal (41,7 %), con proteinuria patológica en 4 pacientes (mediana de 1.644,5 mg/24 h), y la leucopenia (25,0 %) (Figura 1). Los ANA fueron positivos en 8 pacientes (66,7 %), el anti-ADN de doble cadena en 6 (50,0 %) y hubo C3 y C4 bajos en 6 (50,0 %); el anti-RNP fue positivo en 4 de los 5 pacientes evaluados. El SLEDAI-2K medio fue de 9,0 ± 6,5, con predominio de actividad leve y moderada.", "El predominio femenino y la alta frecuencia de compromiso articular y renal coinciden con las cohortes de LES de inicio temprano, donde la nefritis lúpica supera el 35 %. La hipocomplementemia en la mitad de los pacientes sugiere activación de la vía clásica por inmunocomplejos. Limitaciones: muestra pequeña, datos faltantes que pueden subestimar las frecuencias y ausencia de un grupo de inicio tardío."]],
+  ["Conclusión", ["En adultos jóvenes con LES predominaron las mujeres, el compromiso articular y renal y la hipocomplementemia, con actividad moderada al diagnóstico. Estos hallazgos refuerzan la necesidad de vigilancia renal temprana en esta población."]]
+ ],
+ "annexes": [
+  {"type": "table", "title": "Tabla 1. Variables cuantitativas en pacientes con lupus eritematoso sistémico de inicio temprano (n = 12)", "colW": [0.38, 0.12, 0.22, 0.28],
+   "header": ["Variable", "n válido", "Estadístico", "Valor"],
+   "rows": [
+    ["Edad al diagnóstico (años)", "12", "Media ± DE", "21,4 ± 2,6"],
+    ["Leucocitos (/mm³)", "10", "Media ± DE", "7.080 ± 3.188"],
+    ["Plaquetas (/mm³)", "10", "Media ± DE", "248.400 ± 64.448"],
+    ["Título de ANA (dilución)", "8", "Mediana [RIC]", "920 [510-1.280]"],
+    ["Título de anti-ADN de doble cadena (dilución)", "7", "Mediana [RIC]", "80 [40-80]"],
+    ["C3 (mg/dL)", "10", "Media ± DE", "82,3 ± 38,8"],
+    ["C4 (mg/dL)", "9", "Media ± DE", "10,1 ± 6,7"],
+    ["Proteinuria (mg/24 h)", "4", "Mediana [RIC]", "1.644,5 [263-6.386]"],
+    ["SLEDAI-2K (puntos)", "8", "Media ± DE", "9,0 ± 6,5"]],
+   "note": "ANA: anticuerpos antinucleares; DE: desviación estándar; RIC: rango intercuartílico; SLEDAI-2K: Systemic Lupus Erythematosus Disease Activity Index 2000."},
+  {"type": "figure", "path": "/home/user/nes/panlar2027/congreso_reumatologia_2027/les_inicio_temprano/Figura1_LES_inicio_temprano.png", "caption": "Figura 1. Frecuencia de manifestaciones clínicas, perfil inmunológico y actividad de la enfermedad en pacientes con lupus eritematoso sistémico de inicio temprano (n = 12). ANA: anticuerpos antinucleares; anti-RNP: antirribonucleoproteína; SLEDAI-2K: Systemic Lupus Erythematosus Disease Activity Index 2000."}
+ ],
+ "refs": []
+}
